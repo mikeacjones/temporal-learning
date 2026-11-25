@@ -37,6 +37,12 @@ memory or prior knowledge alone.
   present a guess as a fact.
 - Stored notes in this repo are records of what was taught, not a source of
   truth. Re-verify before reusing them.
+- When the docs do not settle a behaviour, or you are about to contradict an
+  answer the learner is confident in, run it. The Temporal CLI and `uv` are
+  installed, so a dev server on a spare port plus a short Python script is
+  enough. Keep scripts worth rerunning in `experiments/`, with the observed
+  result and the versions in the docstring. Say which claims were observed
+  and which were only read.
 
 ## How a session runs
 
@@ -61,3 +67,4 @@ about the learner warrants it, and note why in the session log.
 - `METHOD.md`: the teaching method and the research behind it.
 - `CURRICULUM.md`: the learning path and the doc sources for each unit.
 - `PROGRESS.md`: learner profile, mastery map, review queue, session log.
+- `experiments/`: runnable scripts that settled a question, with results.
