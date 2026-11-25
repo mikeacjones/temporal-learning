@@ -95,6 +95,23 @@ errors outstanding. It keeps being reviewed until level 4. If the check
 shows gaps, re-teach from a different angle and re-check in the same session
 rather than moving on.
 
+## Depth for the AI fluency track
+
+Track A in `CURRICULUM.md` has a lower ceiling than the Temporal phases,
+because the learner asked for fluency, not expertise.
+
+- Rungs used: Recall, Mechanism at whiteboard level (no derivations), Apply
+  as back-of-envelope arithmetic or reading someone else's design, and
+  Explain. Diagnose and Design are used only where the unit meets Temporal
+  (A11 and A12).
+- The gate is the same: level 2 with no confident errors outstanding. The
+  target is level 2 held across the spaced reviews, not level 4.
+- The expertise-reversal finding cuts the other way here. The learner is new
+  to most of this, so a unit opens with one pre-question and then a short
+  worked explanation or a small runnable demonstration, before practice.
+- Every unit ends with the conversation it prepares for: what an ML engineer
+  would say, what to ask back, and the claim that would give away a bluff.
+
 ## Review schedule
 
 After a learning is passed, it is reviewed at expanding gaps: the next

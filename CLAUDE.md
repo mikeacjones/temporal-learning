@@ -6,6 +6,10 @@ command of every aspect of Temporal: use cases, mechanics, production
 operations, Temporal Cloud, server internals, and the customer-facing judgment
 a Staff SA needs.
 
+A second, shallower track covers AI and machine learning (Track A in
+`CURRICULUM.md`): enough to hold a credible conversation about traditional
+ML, transformers, quantization and the like, not to practise them.
+
 All teaching happens in the console. This repository holds only the records
 that make the teaching continuous across sessions.
 
@@ -43,6 +47,20 @@ memory or prior knowledge alone.
   enough. Keep scripts worth rerunning in `experiments/`, with the observed
   result and the versions in the docstring. Say which claims were observed
   and which were only read.
+
+The rule covers the AI track too, with different sources:
+
+- Source order: the original paper or an established textbook or university
+  course; then the documentation of the library concerned (scikit-learn,
+  PyTorch, Hugging Face, llama.cpp); then vendor documentation for claims
+  about a specific product. Blog posts and explainers are leads.
+- The fundamentals are stable, but still read the source before teaching or
+  grading. Anything about the current landscape (which models exist, their
+  sizes, prices, benchmark standings, what a library supports) is volatile:
+  fetch it that day and give the date with it.
+- Small things can be run locally with `uv` (scikit-learn, NumPy, a
+  tokenizer, a small quantized model). Prefer a run to an assertion when it
+  makes the idea concrete.
 
 ## How a session runs
 

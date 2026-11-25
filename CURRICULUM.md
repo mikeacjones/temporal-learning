@@ -217,6 +217,9 @@ Sources: `troubleshooting` and its sub-pages, `evaluate/features/observability`,
 
 ## Phase 12: AI and agents
 
+Temporal's side of AI. The general background (what a model, a tool call or
+retrieval is) comes from Track A, units A11 and A12, which are taught first.
+
 - 12.1 Why durable execution fits agentic loops
 - 12.2 Tool calling, human in the loop, guardrails, structured output
 - 12.3 Agent framework integrations and durable MCP
@@ -244,6 +247,93 @@ Sources: `evaluate/why-temporal`, `evaluate/understanding-temporal`,
 `evaluate/features/job-queue`, `best-practices/multi-tenant-patterns`,
 `best-practices/knowledge-hub`, `evaluate/product-release-stages`,
 `cloud/deprecation-policy`, plus the Temporal blog and case studies
+
+## Track A: AI fluency
+
+Added 2026-11-25 at the learner's request. It runs alongside the Temporal
+phases, not after them.
+
+The goal is narrower than for Temporal: hold a credible conversation with an
+ML engineer or an AI platform lead. That means using the vocabulary
+correctly, following their architecture, doing the back-of-envelope
+arithmetic (memory, tokens, cost), knowing where the failure modes are, and
+knowing where the learner's knowledge stops. It does not mean deriving the
+maths or training models for a living. `METHOD.md` sets the depth ceiling.
+
+- A1 The map: AI, machine learning, deep learning and generative AI;
+  supervised, unsupervised, self-supervised and reinforcement learning;
+  training versus inference; parameters versus hyperparameters
+- A2 Traditional ML, the workflow: features and labels, train, validation
+  and test sets, overfitting and generalisation, leakage, cross-validation
+- A3 Traditional ML, the model families and when each is used: linear and
+  logistic regression, decision trees, random forests, gradient boosting,
+  nearest neighbours, k-means
+- A4 Evaluating a model: precision, recall, F1, ROC AUC, calibration, class
+  imbalance, and why accuracy misleads
+- A5 Neural networks: layers, weights, activations, loss, gradient descent,
+  backpropagation, batches and epochs, why GPUs
+- A6 Tokens and embeddings: tokenisation, vocabulary, embedding vectors,
+  similarity, vector search
+- A7 The transformer: self-attention, heads and layers, positional
+  information, encoder versus decoder, the context window, and why it
+  displaced recurrent networks
+- A8 How a language model is made: pretraining, fine-tuning, instruction and
+  preference tuning, LoRA and other parameter-efficient methods, distillation
+- A9 Inference mechanics: autoregressive generation, sampling (temperature,
+  top-k, top-p), the KV cache, time to first token and tokens per second,
+  batching, why long context costs more
+- A10 Model size and compression: from parameter count to memory, floating
+  point precisions, quantization (post-training versus quantization-aware,
+  8-bit and 4-bit, GGUF and the common schemes), pruning, what accuracy is
+  traded away
+- A11 Language models in applications: prompts and context, retrieval
+  augmented generation, tool calling, agents, structured output, evals,
+  hallucination. Taught before Phase 12, which builds on it.
+- A12 The ML lifecycle in production: data and training pipelines, feature
+  stores, model registries, serving, drift and monitoring, GPU scheduling,
+  and where durable execution fits. Taught before 12.5 and 13.2.
+- A13 Other families worth recognising: convolutional and recurrent
+  networks, diffusion models, multimodal models, recommendation systems
+- A14 The current landscape: open-weight versus hosted models, model names
+  and sizes, benchmarks, pricing units, serving stacks. This changes month
+  to month; it is fetched on the day and never stored here as fact.
+
+Scheduling: about one learning in three comes from this track, so the
+Temporal path keeps its pace and the two are interleaved. Its review items
+go in the same queue as the Temporal ones. A unit can be pulled forward when
+a Temporal unit needs it or the learner has a conversation coming up.
+
+Sources (each responded on 2026-11-25; the content is read when the unit is
+taught):
+
+- Textbooks and courses: Prince, "Understanding Deep Learning"
+  (`https://udlbook.github.io/udlbook/`); Goodfellow, Bengio and Courville,
+  "Deep Learning" (`https://www.deeplearningbook.org/`); "Dive into Deep
+  Learning" (`https://d2l.ai/`); Stanford CS229 (`https://cs229.stanford.edu/`),
+  CS224N (`https://web.stanford.edu/class/cs224n/`) and CS336
+  (`https://cs336.stanford.edu/`); Google's Machine Learning Crash Course
+  and glossary (`https://developers.google.com/machine-learning/crash-course`,
+  `https://developers.google.com/machine-learning/glossary`)
+- Papers: "Attention Is All You Need" (`https://arxiv.org/abs/1706.03762`);
+  LoRA (`https://arxiv.org/abs/2106.09685`); retrieval augmented generation
+  (`https://arxiv.org/abs/2005.11401`); denoising diffusion
+  (`https://arxiv.org/abs/2006.11239`)
+- Library documentation: scikit-learn user guide
+  (`https://scikit-learn.org/stable/user_guide.html`, with
+  `modules/cross_validation.html` and `modules/model_evaluation.html`);
+  Hugging Face Transformers (`https://huggingface.co/docs/transformers/` with
+  `tokenizer_summary`, `generation_strategies`, `kv_cache` and
+  `quantization/overview`), Optimum
+  (`https://huggingface.co/docs/optimum/concept_guides/quantization`), PEFT
+  (`https://huggingface.co/docs/peft/index`), the GGUF page
+  (`https://huggingface.co/docs/hub/gguf`) and the LLM course
+  (`https://huggingface.co/learn/llm-course/chapter1/1`); PyTorch
+  quantization (`https://docs.pytorch.org/docs/stable/quantization.html`);
+  llama.cpp (`https://github.com/ggml-org/llama.cpp`); vLLM
+  (`https://docs.vllm.ai/en/latest/`); Sentence Transformers
+  (`https://sbert.net/`)
+- Lifecycle: `https://ml-ops.org/`, plus the Temporal `ai` pages listed under
+  Phase 12
 
 ## SDK depth
 
