@@ -43,6 +43,14 @@ Sources:
 These were read as search summaries and secondary accounts, not the full
 papers. Treat effect sizes as approximate.
 
+## One question at a time
+
+Ask one question per turn, wait for the answer, give feedback, then ask the
+next. This applies to pre-questions, checks, reviews and any diagnostic. The
+learner said after session 0 that eight questions in one message was too
+many. Do not stack sub-questions inside one question, and keep feedback short
+enough to read in one go.
+
 ## The shape of one learning
 
 1. **Verify.** Fetch the current docs for the unit (see `CLAUDE.md`).
@@ -100,5 +108,5 @@ gaps, which are a practical choice.
 - Reviews use new questions on the same idea, not the same wording, and mix
   topics. At least one review question per session combines two or more
   units.
-- A session opens with at most about five review items so new material still
-  fits.
+- A session opens with at most about five review items, asked one at a time,
+  so new material still fits.
